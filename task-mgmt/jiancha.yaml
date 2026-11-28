@@ -31,7 +31,7 @@ denv:
   # logs: /Users/zach/Documents/denv/logs
 
 colligo:
-  tracer: /Users/zach/Documents/zv/projects/design/tracer-bullet
+  # tracer: /Users/zach/Documents/zv/projects/design/tracer-bullet
   # org: /Users/zach/Documents/zv/work/colligo/docs/org
   worklogs: /Users/zach/Documents/zv/work/colligo/docs/worklogs
   eng:
