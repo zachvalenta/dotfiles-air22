@@ -8,6 +8,11 @@ notes:
   bookcase:
     path: /Users/zach/Documents/zv/notes/bookcase
     sync: master
+
+contextuals:
+  lifetime:
+    path: /Users/zach/Documents/zv/personal/.lifetime
+    sync: sprint
   worldview:
     path: /Users/zach/Documents/zv/personal/worldview
     sync: main
@@ -15,25 +20,26 @@ notes:
     path: /Users/zach/Documents/zv/personal/corkboard-tasks
     sync: main
 
-projects:
+za:
+  card scan: /Users/zach/Desktop/card-scan
+  dot: /Users/zach/Documents/denv/dotfiles
+
+# projects:
   # resume: /Users/zach/Documents/zv/projects/tools/resume-typst
   # alt: /Users/zach/Documents/zv/projects/tools/altman
   # lifetime: /Users/zach/Documents/zv/projects/tools/ats
-  card scan: /Users/zach/Desktop/card-scan
 
-
-denv:
-  dot: /Users/zach/Documents/denv/dotfiles
-  worklogs:
-    path: /Users/zach/Documents/zv/personal/worklogs
-    sync: sprint
+# denv:
+  # worklogs:
+  #   path: /Users/zach/Documents/zv/personal/worklogs
+  #   sync: sprint
   # bin: /Users/zach/Documents/denv/bin
   # logs: /Users/zach/Documents/denv/logs
 
-colligo:
+# colligo:
   # tracer: /Users/zach/Documents/zv/projects/design/tracer-bullet
   # org: /Users/zach/Documents/zv/work/colligo/docs/org
-  worklogs: /Users/zach/Documents/zv/work/colligo/docs/worklogs
-  eng:
-    path: /Users/zach/Documents/zv/work/colligo/docs/eng
-    sync: main
+  # worklogs: /Users/zach/Documents/zv/work/colligo/docs/worklogs
+  # eng:
+  #   path: /Users/zach/Documents/zv/work/colligo/docs/eng
+  #   sync: main
