@@ -20,9 +20,11 @@
 		"description": "YAML metadata",
 		"body": [
             "```yaml",
-            "desc: $1",
-            "related:",
+            "desc:",
+            "related: $1",
             "resources:",
+            "done:",
+            "todo:",
             "```"
         ]
     },
