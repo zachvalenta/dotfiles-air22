@@ -21,8 +21,10 @@ contextuals:
     sync: main
 
 za:
-  card scan: /Users/zach/Desktop/card-scan
   dot: /Users/zach/Documents/denv/dotfiles
+  card scan: /Users/zach/Documents/zv/projects/ml/card-scan
+  hi-c: /Users/zach/Documents/zv/projects/music/hi-c
+  stepladder: /Users/zach/Documents/zv/projects/music/stepladder
 
 # projects:
   # resume: /Users/zach/Documents/zv/projects/tools/resume-typst
