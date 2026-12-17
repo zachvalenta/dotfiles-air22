@@ -176,7 +176,6 @@ alias cd='function cdl(){ cd "$1"; pwd; sl;}; cdl'
 alias cppath='pwd | pbcopy'
 alias ic="imgcat"
 alias jl="jless -r"
-alias m="make"
 alias j="just"
 alias mkd='function mkd(){ mkdir "$1"; cd "$1";}; mkd'
 alias nv="nvim"
@@ -303,6 +302,11 @@ alias gca="git c --amend"  # commit amend
 alias gcne="git c --amend --no-edit"  # commit amend
 alias gp="ga; gcne; git push -f"      # commit + force push
 alias gshow="git log --format=%B -n 1"  # msg description for commit
+
+function when(){
+    query="$1"
+    git log -S "$query" --pretty=format:"%h %ad %s" --date=short
+}
 
 ###
 # 🛣 PATH
