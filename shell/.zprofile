@@ -116,7 +116,8 @@ alias jf="\cd /Users/zach/Documents/zv/personal/corkboard-tasks; t 2"
 alias step="bat /Users/zach/Documents/zv/projects/music/stepladder/ladder.yaml"
 alias muz="\cd /Users/zach/Documents/zv/projects/music/; ll"
 alias mus="\cd $DOMAINS_DIR/art/music; t"
-alias hic="\cd /Users/zach/Documents/zv/projects/music/hi-c; t"
+alias riab="\cd /Users/zach/Documents/zv/projects/music/riab; t"
+alias babel="\cd /Users/zach/Documents/zv/projects/music/babel; t"
 
 # CODE
 alias vc="cd $HOME/.config/nvim/lua/zv"
@@ -152,7 +153,7 @@ alias ce="\cd /Users/zach/Documents/zv/work/colligo/docs/eng; t 2"
 alias org="\cd /Users/zach/Documents/zv/work/colligo/docs/org; t 2"
 
 # DOCS
-alias dom="\cd $DOMAINS_DIR; jbdom"
+alias dom="\cd $DOMAINS_DIR; t 2; jbdom"
 alias sw="\cd $SW_DIR; jbsw"
 alias sha="\cd $SW_DIR/sand; t"
 alias shu="cd $ZV_DIR/notes/bookcase"
@@ -176,7 +177,6 @@ alias cd='function cdl(){ cd "$1"; pwd; sl;}; cdl'
 alias cppath='pwd | pbcopy'
 alias ic="imgcat"
 alias jl="jless -r"
-alias m="make"
 alias j="just"
 alias mkd='function mkd(){ mkdir "$1"; cd "$1";}; mkd'
 alias nv="nvim"
@@ -303,6 +303,11 @@ alias gca="git c --amend"  # commit amend
 alias gcne="git c --amend --no-edit"  # commit amend
 alias gp="ga; gcne; git push -f"      # commit + force push
 alias gshow="git log --format=%B -n 1"  # msg description for commit
+
+function when(){
+    query="$1"
+    git log -S "$query" --pretty=format:"%h %ad %s" --date=short
+}
 
 ###
 # 🛣 PATH
